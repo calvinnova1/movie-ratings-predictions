@@ -30,7 +30,7 @@ Models use fixed settings with no hyperparameter search. Differences between
 models were not tested for statistical significance.
 
 ## Files
-- `updated_no_svd.ipynb`: the full analysis and experiments
+- `movie_ratings_predictions.ipynb`: the full analysis and experiments
 
 ## How to run
 1. Download MovieLens 32M from https://grouplens.org/datasets/movielens/32m/
